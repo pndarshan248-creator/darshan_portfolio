@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="en" class="is-loading">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050507">
+  <meta name="description" content="Darshan PN — Full Stack Developer building clean, scalable web applications and data-driven solutions.">
+  <title>Darshan PN — Full Stack Developer</title>
+  <script>
+    try {
+      const savedTheme = localStorage.getItem("portfolio-theme");
+      document.documentElement.dataset.theme = savedTheme === "light" ? "light" : "dark";
+    } catch (error) {
+      document.documentElement.dataset.theme = "dark";
+      console.warn("Portfolio theme preference could not be loaded:", error);
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800;900&family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css?v=2">
+</head>
+<body class="loading">
+  <div id="preloader" class="preloader" aria-label="Loading portfolio" aria-busy="true">
+    <div class="preloader-center">
+      <h1 class="preloader-title">DARSHAN PN</h1>
+      <div class="preloader-track" id="preloaderMeter" role="progressbar" aria-label="Portfolio loading progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+        <span id="preloaderFill"></span>
+      </div>
+      <span class="preloader-percent" id="preloaderPercent" aria-hidden="true">00%</span>
+    </div>
+  </div>
+  <div class="reading-progress" aria-hidden="true"><span id="progressBar"></span></div>
+  <header class="site-header">
+    <a class="wordmark" href="#home" aria-label="Darshan PN, home">DARSHAN PN<span class="wordmark-dot">.</span></a>
+    <button class="theme-toggle" type="button" aria-label="Toggle dark or light theme" aria-pressed="false" data-theme-toggle>
+      <svg class="theme-icon" data-theme-icon="sun" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path>
+      </svg>
+      <svg class="theme-icon" data-theme-icon="moon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+        <path d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z"></path>
+      </svg>
+    </button>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primaryNav">
+      <span></span><span></span>
+    </button>
+    <nav class="primary-nav" id="primaryNav" aria-label="Primary navigation">
+      <a href="#home" class="nav-link active">HOME</a>
+      <a href="#about" class="nav-link">ABOUT</a>
+      <a href="#education" class="nav-link">EDUCATION</a>
+      <a href="#service" class="nav-link">SERVICE</a>
+      <a href="#project" class="nav-link">PROJECT</a>
+      <a href="#components" class="nav-link">COMPONENTS</a>
+      <a href="#contact" class="nav-link">CONTACT</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home" aria-label="Darshan PN portfolio hero">
+      <div class="hero-grain" aria-hidden="true"></div>
+      <div class="particle-dust" aria-hidden="true"></div>
+      <p class="hero-index reveal">INDEPENDENT DEVELOPER <span>—</span> AVAILABLE FOR OPPORTUNITIES</p>
+      <h1 class="hero-title">PORTFOLIO</h1>
+      <div class="hero-bottom">
+        <p class="hero-role"><strong>Full Stack</strong> <em>Developer</em></p>
+        <div class="hero-actions reveal">
+          <a class="round-link" href="#about" aria-label="Scroll to about section"><span aria-hidden="true">↙</span></a>
+          <button class="button hero-contact-trigger" type="button" aria-haspopup="dialog" aria-controls="heroContactModal">Contact <span aria-hidden="true">↗</span></button>
+        </div>
+      </div>
+      <span class="hero-coordinate" aria-hidden="true">13° 04' N / 77° 35' E</span>
+    </section>
+
+    <section class="about section-shell" id="about">
+      <div class="about-heading reveal">
+        <p class="eyebrow">01 / ABOUT ME</p>
+        <h2 class="section-title metallic">Intro<span class="period">.</span></h2>
+      </div>
+      <div class="about-card reveal">
+        <span class="card-mark" aria-hidden="true">“</span>
+        <p>Hey, I'm <strong>Darshan PN.</strong> A <strong>Full Stack Developer</strong> skilled in building clean, scalable web applications and data-driven solutions. I work across the stack using <strong>HTML, CSS, JavaScript, TypeScript, Python, Java, SQL, and Excel</strong>—turning ideas into responsive, high-performance digital products.</p>
+        <div class="about-card-foot"><span>DESIGN-MINDED. DETAIL-DRIVEN.</span><span>INDIA <i aria-hidden="true">↗</i></span></div>
+      </div>
+    </section>
+
+    <section class="education section-shell" id="education" aria-labelledby="educationTitle">
+      <div class="education-heading reveal">
+        <p class="eyebrow">ACADEMIC BACKGROUND</p>
+        <h2 class="section-title metallic" id="educationTitle">Education<span class="period">.</span></h2>
+      </div>
+      <div class="education-grid">
+        <article class="education-card reveal">
+          <span class="education-index" aria-hidden="true">01</span>
+          <p class="education-level">POSTGRADUATE</p>
+          <h3>Master of Computer</h3>
+          <p class="education-institution">Chanakya University</p>
+        </article>
+        <article class="education-card reveal">
+          <span class="education-index" aria-hidden="true">02</span>
+          <p class="education-level">UNDERGRADUATE</p>
+          <h3>Bachelor of Commerce</h3>
+          <p class="education-institution">Bengaluru City University</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="stack-section section-shell" id="components" aria-labelledby="stackTitle">
+      <div class="section-topline reveal">
+        <p class="eyebrow" id="stackTitle">02 / THE STACK</p>
+        <p class="topline-note">TOOLS FOR TURNING IDEAS INTO REALITY</p>
+      </div>
+      <div class="marquee-wrap" aria-label="Skills and technologies">
+        <div class="marquee-track" aria-hidden="true">
+          <div class="marquee-row">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>TypeScript</span><span>Python</span><span>Java</span><span>SQL</span><span>Excel</span>
+          </div>
+          <div class="marquee-row">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>TypeScript</span><span>Python</span><span>Java</span><span>SQL</span><span>Excel</span>
+          </div>
+        </div>
+        <div class="marquee-track reverse" aria-hidden="true">
+          <div class="marquee-row">
+            <span>Git</span><span>GitHub</span><span>REST APIs</span><span>VS Code</span><span>Responsive Design</span><span>Data Analysis</span><span>Frontend</span><span>Backend</span>
+          </div>
+          <div class="marquee-row">
+            <span>Git</span><span>GitHub</span><span>REST APIs</span><span>VS Code</span><span>Responsive Design</span><span>Data Analysis</span><span>Frontend</span><span>Backend</span>
+          </div>
+        </div>
+        <div class="marquee-track" aria-hidden="true">
+          <div class="marquee-row">
+            <span>Python</span><span>Java</span><span>SQL</span><span>Excel</span><span>HTML</span><span>TypeScript</span><span>CSS</span><span>JavaScript</span>
+          </div>
+          <div class="marquee-row">
+            <span>Python</span><span>Java</span><span>SQL</span><span>Excel</span><span>HTML</span><span>TypeScript</span><span>CSS</span><span>JavaScript</span>
+          </div>
+        </div>
+        <div class="marquee-track reverse" aria-hidden="true">
+          <div class="marquee-row">
+            <span>Frontend</span><span>Backend</span><span>Git</span><span>REST APIs</span><span>Data Analysis</span><span>VS Code</span><span>GitHub</span><span>Responsive Design</span>
+          </div>
+          <div class="marquee-row">
+            <span>Frontend</span><span>Backend</span><span>Git</span><span>REST APIs</span><span>Data Analysis</span><span>VS Code</span><span>GitHub</span><span>Responsive Design</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services section-shell" id="service">
+      <div class="services-heading reveal">
+        <p class="eyebrow">03 / SERVICES</p>
+        <h2 class="section-title metallic">WHAT I CAN<br>DO<span class="period">.</span></h2>
+      </div>
+      <div class="service-list">
+        <a class="service-row reveal" href="#contact"><span class="service-number">01</span><span class="service-name">FULL STACK WEB DEVELOPMENT</span><span class="service-arrow">↘</span></a>
+        <a class="service-row reveal" href="#contact"><span class="service-number">02</span><span class="service-name">UI &amp; INTERACTIVE ANIMATION</span><span class="service-arrow">↘</span></a>
+        <a class="service-row reveal" href="#contact"><span class="service-number">03</span><span class="service-name">BACKEND &amp; SQL DATABASES</span><span class="service-arrow">↘</span></a>
+        <a class="service-row reveal" href="#contact"><span class="service-number">04</span><span class="service-name">PYTHON &amp; AUTOMATION</span><span class="service-arrow">↘</span></a>
+        <a class="service-row reveal" href="#contact"><span class="service-number">05</span><span class="service-name">EXCEL &amp; DATA ANALYTICS</span><span class="service-arrow">↘</span></a>
+        <a class="service-row reveal" href="#contact"><span class="service-number">06</span><span class="service-name">JAVA APPLICATION DEVELOPMENT</span><span class="service-arrow">↘</span></a>
+      </div>
+    </section>
+
+    <section class="projects section-shell" id="project">
+      <div class="projects-header reveal">
+        <div>
+          <p class="eyebrow">04 / A FEW THINGS I'VE MADE</p>
+          <h2 class="projects-title metallic">SELECTED <em>work</em><span class="period">.</span></h2>
+        </div>
+        <div class="projects-intro">
+          <p>A collection of thoughtful digital experiences, built with purpose and a little curiosity.</p>
+          <a class="button button-light" href="https://github.com/pndarshan248-creator" target="_blank" rel="noopener noreferrer">Read More <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+
+      <article class="project-item reveal">
+        <div class="project-visual habit-visual" aria-label="Habit tracker app interface preview">
+          <div class="app-window habit-window">
+            <div class="app-top"><span class="app-logo">habit<span>flow</span></span><span class="app-menu">•••</span></div>
+            <div class="app-greeting">Good morning, Darshan <span>✳</span><small>Small steps, every day.</small></div>
+            <div class="app-stat"><div><small>CURRENT STREAK</small><strong>12 <i>days</i></strong></div><div class="stat-ring"><span>82%</span></div></div>
+            <div class="app-calendar"><small>THIS WEEK</small><div><b>M</b><b>T</b><b>W</b><b>T</b><b>F</b><b>S</b><b>S</b></div><div class="calendar-dots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+            <div class="habit-task"><span class="task-check">✓</span><span>Read for 20 minutes<small>DAILY · PERSONAL</small></span><b>↗</b></div>
+          </div>
+          <span class="visual-caption">PRODUCT DESIGN / 2025</span>
+        </div>
+        <div class="project-copy">
+          <p class="project-meta"><span>01</span> — PERSONAL PROJECT</p>
+          <h3>HABIT <em>flow</em><br>TRACKER APP</h3>
+          <p class="project-description">A cross-platform habit tracking app designed to track daily streaks, visualize weekly completion rates, and break long-term goals into flexible schedules with per-habit statistics and a 30-day calendar view.</p>
+          <div class="project-actions"><button class="button button-light demo-trigger" type="button" data-demo="habit" aria-haspopup="dialog">Live Demo <span aria-hidden="true">↗</span></button><a class="button button-outline" href="https://github.com/pndarshan248-creator" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></div>
+        </div>
+      </article>
+
+      <article class="project-item project-reverse reveal">
+        <div class="project-visual budget-visual" aria-label="Budget tracker app interface preview">
+          <div class="app-window budget-window">
+            <div class="app-top"><span class="budget-title">Overview <small>May 2025⌄</small></span><span class="avatar-dot">D</span></div>
+            <div class="balance-card"><small>TOTAL BALANCE</small><strong>$4,280.50</strong><div><span>↗ 12.8%</span> vs last month</div></div>
+            <div class="budget-chart"><div class="chart-label"><small>SPENDING</small><small>$1,240 / $2,000</small></div><div class="chart-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="chart-months"><span>01 MAY</span><span>15 MAY</span><span>31 MAY</span></div></div>
+            <div class="budget-lower"><span>Monthly budget <b>62%</b></span><div class="budget-progress"><i></i></div><small>You're doing great. Keep it up!</small></div>
+          </div>
+          <span class="visual-caption">FINANCE / PRODUCTIVITY</span>
+        </div>
+        <div class="project-copy">
+          <p class="project-meta"><span>02</span> — PERSONAL PROJECT</p>
+          <h3>BUDGET <em>flow</em><br>EXPENSE TRACKER</h3>
+          <p class="project-description">A personal finance app for logging income and expenses quickly. Features a fast numeric-entry flow, category budgets with progress tracking, month-over-month comparisons, and a full analytics dashboard covering savings rate and spending breakdowns.</p>
+          <div class="project-actions"><button class="button button-light demo-trigger" type="button" data-demo="budget" aria-haspopup="dialog">Live Demo <span aria-hidden="true">↗</span></button><a class="button button-outline" href="https://github.com/pndarshan248-creator" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></div>
+        </div>
+      </article>
+
+      <article class="project-item reveal">
+        <div class="project-visual mind-visual" aria-label="Mind Pixel innovation studio website preview">
+          <div class="mind-window">
+            <div class="mind-nav"><span>M<span class="mind-star">✳</span>PIXEL</span><span>WORK&nbsp;&nbsp;&nbsp; ABOUT&nbsp;&nbsp;&nbsp; CONTACT</span></div>
+            <div class="mind-copy"><small>INDEPENDENT AI STUDIO</small><h4>Ideas into<br><em>intelligence.</em></h4><span class="mind-cta">LET'S BUILD SOMETHING ↗</span></div>
+            <div class="code-card"><div><i></i><i></i><i></i><span>innovation.js</span></div><code><b>const</b> ideas = <em>imagination</em>;<br><b>while</b> (ideas) {<br>&nbsp;&nbsp;build(ideas);<br>}</code><span class="code-cursor"></span></div>
+            <div class="mind-footer"><span>THINK BEYOND THE ORDINARY</span><span>01 — 03</span></div>
+          </div>
+          <span class="visual-caption">WEB EXPERIENCE / AI</span>
+        </div>
+        <div class="project-copy">
+          <p class="project-meta"><span>03</span> — CONCEPT PROJECT</p>
+          <h3>MIND <em>pixel</em><br>INNOVATION STUDIO</h3>
+          <p class="project-description">A marketing and lead-generation web platform for an AI innovation studio. Features an animated particle-network hero, live typewriter code window, animated statistics counters, and clean SEO-ready structure.</p>
+          <div class="project-actions"><button class="button button-light demo-trigger" type="button" data-demo="mind" aria-haspopup="dialog">Live Demo <span aria-hidden="true">↗</span></button><a class="button button-outline" href="https://github.com/pndarshan248-creator" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></div>
+        </div>
+      </article>
+    </section>
+
+    <footer class="contact section-shell" id="contact">
+      <div class="contact-heading reveal">
+        <p class="eyebrow">05 / YOUR NEXT IDEA STARTS HERE</p>
+        <h2 class="contact-title metallic">LET'S TALK<span class="period">.</span></h2>
+      </div>
+      <div class="hello-panel reveal" id="helloGame">
+        <canvas id="helloCanvas" role="img" aria-label="HELLO WORLD pixel brick breaker game" aria-describedby="gameInstructions"></canvas>
+        <p class="sr-only" id="gameInstructions">Click Play to start. Move your mouse or touch across the game area to control the paddle and keep the ball in play.</p>
+        <span class="game-status" id="gameStatus" aria-hidden="true">BREAK THE PIXELS</span>
+        <span class="hello-hint" id="gameHint">MOVE TO STEER · CLEAR THEM ALL</span>
+        <button class="game-button" id="gameButton" type="button" aria-controls="helloCanvas">
+          <span>PLAY</span><span aria-hidden="true">↗</span>
+        </button>
+        <span class="sr-only" id="gameAnnouncement" role="status" aria-live="polite"></span>
+      </div>
+      <div class="contact-bottom reveal">
+        <section class="profile-card contact-glass-card" aria-label="Darshan PN profile and contact details">
+          <header class="profile-header">
+            <div>
+              <h3 class="profile-name metallic">Darshan PN</h3>
+              <p class="profile-role">Full Stack Developer</p>
+            </div>
+            <span class="profile-mark" aria-hidden="true">DP.</span>
+          </header>
+          <div class="profile-stack">
+            <p class="profile-label">CORE STACK</p>
+            <ul class="profile-skills" aria-label="Core skills">
+              <li>Excel</li><li>Python</li><li>SQL</li><li>HTML</li><li>CSS</li><li>Java</li><li>JavaScript</li><li>TypeScript</li>
+            </ul>
+          </div>
+          <div class="contact-cards">
+            <div class="contact-card email-card">
+              <a class="contact-card-link" href="mailto:pnadrshan248@gmail.com">
+                <i class="fa-solid fa-envelope contact-card-icon" aria-hidden="true"></i>
+                <span class="contact-card-content"><span class="contact-card-label">EMAIL</span><strong>pnadrshan248@gmail.com</strong></span>
+                <i class="fa-solid fa-arrow-up-right-from-square contact-card-arrow" aria-hidden="true"></i>
+              </a>
+              <button type="button" id="copyEmail" class="copy-email" data-copy-text="pnadrshan248@gmail.com" aria-label="Copy email address">
+                <i class="fa-solid fa-copy" aria-hidden="true"></i><span>Copy</span>
+              </button>
+              <span class="copy-tooltip" id="copyTooltip" role="status" aria-live="polite"></span>
+            </div>
+            <a class="contact-card" href="tel:+917204510348">
+              <i class="fa-solid fa-phone contact-card-icon" aria-hidden="true"></i>
+              <span class="contact-card-content"><span class="contact-card-label">MOBILE</span><strong>+91 7204510348</strong></span>
+              <i class="fa-solid fa-arrow-up-right-from-square contact-card-arrow" aria-hidden="true"></i>
+            </a>
+            <a class="contact-card" href="https://www.linkedin.com/in/darshan-pn-0040b9218" target="_blank" rel="noopener noreferrer">
+              <i class="fa-brands fa-linkedin-in contact-card-icon" aria-hidden="true"></i>
+              <span class="contact-card-content"><span class="contact-card-label">LINKEDIN</span><strong>www.linkedin.com/in/darshan-pn-0040b9218</strong></span>
+              <i class="fa-solid fa-arrow-up-right-from-square contact-card-arrow" aria-hidden="true"></i>
+            </a>
+            <a class="contact-card" href="https://github.com/pndarshan248-creator" target="_blank" rel="noopener noreferrer">
+              <i class="fa-brands fa-github contact-card-icon" aria-hidden="true"></i>
+              <span class="contact-card-content"><span class="contact-card-label">GITHUB</span><strong>github.com/pndarshan248-creator</strong></span>
+              <i class="fa-solid fa-arrow-up-right-from-square contact-card-arrow" aria-hidden="true"></i>
+            </a>
+            <a class="contact-card" href="https://www.instagram.com/this_is_01darshan/" target="_blank" rel="noopener noreferrer">
+              <i class="fa-brands fa-instagram contact-card-icon" aria-hidden="true"></i>
+              <span class="contact-card-content"><span class="contact-card-label">INSTAGRAM</span><strong>@this_is_01darshan</strong></span>
+              <i class="fa-solid fa-arrow-up-right-from-square contact-card-arrow" aria-hidden="true"></i>
+            </a>
+          </div>
+        </section>
+        <section class="contact-form-card contact-glass-card" aria-labelledby="footerContactTitle">
+          <header class="footer-contact-heading">
+            <p class="profile-label">LET'S TALK</p>
+            <h3 class="footer-contact-title metallic" id="footerContactTitle">Get in Touch</h3>
+            <p>Have a project or opportunity in mind? Drop a message below.</p>
+          </header>
+          <form class="footer-contact-form" data-footer-contact-form>
+            <label>Name<input name="name" type="text" maxlength="60" autocomplete="name" placeholder="Your name" required></label>
+            <label>Email<input name="email" type="email" maxlength="120" autocomplete="email" placeholder="you@example.com" required></label>
+            <label>Message<textarea name="message" rows="4" maxlength="1000" placeholder="A few details about your project..." required></textarea></label>
+            <button class="contact-popup-submit" type="submit" data-default-label="Send Message"><span data-footer-submit-label>Send Message</span><span aria-hidden="true">↗</span></button>
+            <p class="contact-popup-status" data-footer-contact-status role="status" hidden></p>
+          </form>
+        </section>
+      </div>
+      <div class="footer-line"><a class="wordmark" href="#home">DARSHAN PN<span class="wordmark-dot">.</span></a><span>© 2026 Darshan PN. All rights reserved.</span><a href="#home" class="back-top">BACK TO TOP ↑</a></div>
+    </footer>
+    <template id="habitDemoTemplate">
+      <div class="demo-app habit-demo">
+        <header class="demo-intro">
+          <div><p class="demo-kicker">01 / DAILY SYSTEM</p><h1 id="demoTitle">HABIT <em>flow</em></h1><p class="demo-lede">Small steps, consistently. Make today count.</p></div>
+          <div class="demo-date"><span>TODAY</span><strong data-habit-date></strong></div>
+        </header>
+        <div class="demo-metrics habit-metrics">
+          <article class="demo-metric"><span>COMPLETION</span><strong data-habit-completion>0%</strong><small>of today's habits</small></article>
+          <article class="demo-metric"><span>COMPLETED</span><strong data-habit-total>0 / 0</strong><small>habits checked off</small></article>
+          <article class="demo-metric"><span>CURRENT STREAK</span><strong><span data-habit-streak>0</span><small class="metric-unit"> DAYS</small></strong><small>keep the rhythm alive</small></article>
+        </div>
+        <div class="demo-columns habit-columns">
+          <section class="demo-panel habits-panel">
+            <div class="demo-panel-heading"><div><p class="demo-kicker">YOUR ROUTINE</p><h2>Today's habits</h2></div><span class="demo-live-dot">LIVE</span></div>
+            <div class="habit-list" data-habit-list></div>
+            <form class="demo-form habit-add-form" data-habit-form>
+              <label class="sr-only" for="newHabit">New habit name</label>
+              <input id="newHabit" name="habit" type="text" maxlength="48" placeholder="Add a new habit..." required>
+              <button class="demo-submit" type="submit">Add Habit <span aria-hidden="true">+</span></button>
+            </form>
+          </section>
+          <div class="habit-insights">
+            <section class="demo-panel">
+              <div class="demo-panel-heading"><div><p class="demo-kicker">LAST 7 DAYS</p><h2>Weekly rhythm</h2></div><span class="demo-muted">COMPLETION</span></div>
+              <div class="habit-chart" data-week-chart></div>
+            </section>
+            <section class="demo-panel">
+              <div class="demo-panel-heading"><div><p class="demo-kicker">CONSISTENCY</p><h2>30-day view</h2></div><span class="demo-muted">LAST 30 DAYS</span></div>
+              <div class="habit-calendar" data-habit-calendar aria-label="Habit completion calendar"></div>
+              <div class="calendar-legend"><span><i></i> Completed</span><span><i></i> Today</span></div>
+            </section>
+          </div>
+        </div>
+      </div>
+    </template>
+    <template id="budgetDemoTemplate">
+      <div class="demo-app budget-demo">
+        <header class="demo-intro">
+          <div><p class="demo-kicker">02 / PERSONAL FINANCE</p><h1 id="demoTitle">BUDGET <em>flow</em></h1><p class="demo-lede">A clearer view of where your money goes.</p></div>
+          <div class="demo-date"><span>ACCOUNT</span><strong>DEMO · INR</strong></div>
+        </header>
+        <div class="demo-metrics budget-metrics">
+          <article class="demo-metric"><span>TOTAL BALANCE</span><strong data-budget-balance>₹0</strong><small>income minus expenses</small></article>
+          <article class="demo-metric"><span>TOTAL INCOME</span><strong data-budget-income>₹0</strong><small>money received</small></article>
+          <article class="demo-metric"><span>TOTAL EXPENSES</span><strong data-budget-expenses>₹0</strong><small>money spent</small></article>
+          <article class="demo-metric"><span>SAVINGS RATE</span><strong data-budget-savings>0%</strong><small>of total income</small></article>
+        </div>
+        <div class="demo-columns budget-columns">
+          <section class="demo-panel budget-entry-panel">
+            <div class="demo-panel-heading"><div><p class="demo-kicker">QUICK ENTRY</p><h2>Log a transaction</h2></div></div>
+            <form class="demo-form budget-form" data-budget-form>
+              <label>Title<input name="title" type="text" maxlength="48" placeholder="e.g. Weekend groceries" required></label>
+              <div class="form-pair">
+                <label>Amount (₹)<input name="amount" type="number" min="0.01" step="0.01" placeholder="0.00" required></label>
+                <label>Type<select name="type"><option value="expense">Expense</option><option value="income">Income</option></select></label>
+              </div>
+              <label>Category<select name="category"><option>Food</option><option>Travel</option><option>Tech</option><option>Bills</option><option>Freelance</option></select></label>
+              <button class="demo-submit" type="submit">Add transaction <span aria-hidden="true">↗</span></button>
+            </form>
+          </section>
+          <div class="budget-insights">
+            <section class="demo-panel">
+              <div class="demo-panel-heading"><div><p class="demo-kicker">SPENDING MIX</p><h2>By category</h2></div><span class="demo-muted">EXPENSES</span></div>
+              <div class="category-breakdown" data-category-breakdown></div>
+            </section>
+            <section class="demo-panel">
+              <div class="demo-panel-heading"><div><p class="demo-kicker">RECENT ACTIVITY</p><h2>Transactions</h2></div><span class="demo-muted" data-transaction-count>0 ITEMS</span></div>
+              <div class="transaction-list" data-transaction-list></div>
+            </section>
+          </div>
+        </div>
+      </div>
+    </template>
+    <template id="mindDemoTemplate">
+      <div class="demo-app mind-demo">
+        <header class="mind-demo-hero">
+          <canvas class="mind-particle-canvas" data-mind-canvas aria-hidden="true"></canvas>
+          <div class="mind-demo-nav"><span>M<span>✳</span>PIXEL</span><button type="button" class="mind-demo-nav-link" data-scroll-contact>LET'S TALK <span aria-hidden="true">↘</span></button></div>
+          <div class="mind-demo-hero-copy">          <p class="demo-kicker">INDEPENDENT AI STUDIO</p><h1 id="demoTitle">Ideas into<br><em>intelligence.</em></h1><p>We turn emerging technology into memorable digital experiences.</p><button type="button" class="mind-demo-cta" data-scroll-contact>START A PROJECT <span aria-hidden="true">↗</span></button></div>
+          <span class="mind-demo-coordinate">01 — 03 / DIGITAL FUTURES</span>
+        </header>
+        <section class="mind-demo-stats" aria-label="Studio statistics">
+          <article><strong><span data-count="50">0</span><i>+</i></strong><span>PROJECTS SHIPPED</span></article>
+          <article><strong><span data-count="99">0</span><i>%</i></strong><span>UPTIME, ALWAYS</span></article>
+          <article><strong><span data-count="24">0</span><i>/7</i></strong><span>HUMAN SUPPORT</span></article>
+        </section>
+        <section class="mind-demo-work">
+          <div><p class="demo-kicker">THE THINKING, IN MOTION</p><h2>Ideas are only<br>the beginning.</h2><p>Our studio builds thoughtful products, automations, and experiences for a world that won't stand still.</p></div>
+          <div class="mind-code-panel"><div class="mind-code-top"><span><i></i><i></i><i></i></span><small>innovation.js</small></div><pre><code data-typewriter aria-label="Animated sample JavaScript"></code><span class="typewriter-cursor" aria-hidden="true"></span></pre></div>
+        </section>
+        <section class="mind-demo-contact" id="mindContact">
+          <div><p class="demo-kicker">HAVE A GOOD ONE?</p><h2>Let's build<br><em>what's next.</em></h2></div>
+          <form class="demo-form mind-contact-form" data-mind-form>
+            <label>Your name<input name="name" type="text" maxlength="60" placeholder="Name" required></label>
+            <label>Email address<input name="email" type="email" placeholder="you@example.com" required></label>
+            <label>What are you building?<textarea name="message" rows="3" maxlength="500" placeholder="A few details about your project..." required></textarea></label>
+            <button class="demo-submit" type="submit" data-default-label="Start a Project"><span data-submit-label>Start a Project</span><span aria-hidden="true">↗</span></button>
+            <p class="mind-form-confirmation" data-mind-confirmation role="status" hidden></p>
+          </form>
+        </section>
+      </div>
+    </template>
+    <div class="demo-modal" id="demoModal" aria-hidden="true">
+      <div class="demo-backdrop" data-demo-close></div>
+      <section class="demo-shell" role="dialog" aria-modal="true" aria-labelledby="demoTitle" tabindex="-1">
+        <div class="demo-toolbar">
+          <span class="demo-toolbar-mark">DARSHAN PN <i> / INTERACTIVE DEMO</i></span>
+          <button class="demo-back-button" type="button" data-demo-close><span aria-hidden="true">←</span> Back to Portfolio</button>
+        </div>
+        <div class="demo-content" id="demoContent"></div>
+      </section>
+    </div>
+  </main>
+  <div class="contact-modal" id="heroContactModal" aria-hidden="true" inert>
+    <div class="contact-modal-backdrop" data-contact-close></div>
+    <section class="contact-modal-panel" role="dialog" aria-modal="true" aria-labelledby="heroContactTitle" tabindex="-1">
+      <button class="contact-modal-close" type="button" data-contact-close aria-label="Close contact form">×</button>
+      <div class="contact-modal-heading">
+        <p class="demo-kicker">HAVE A PROJECT IN MIND?</p>
+        <h2 class="contact-modal-title metallic" id="heroContactTitle">Get in Touch</h2>
+        <p>Tell me a little about what you'd like to build.</p>
+      </div>
+      <form class="contact-popup-form" data-hero-contact-form>
+        <label>Name<input name="name" type="text" maxlength="60" autocomplete="name" placeholder="Your name" required></label>
+        <label>Email<input name="email" type="email" maxlength="120" autocomplete="email" placeholder="you@example.com" required></label>
+        <label>Message<textarea name="message" rows="4" maxlength="1000" placeholder="A few details about your project..." required></textarea></label>
+        <button class="contact-popup-submit" type="submit" data-default-label="Send Message"><span data-hero-submit-label>Send Message</span><span aria-hidden="true">↗</span></button>
+        <p class="contact-popup-status" data-hero-contact-status role="status" hidden></p>
+      </form>
+    </section>
+  </div>
+  <script src="script.js?v=2"></script>
+  <noscript><style>.preloader { display: none !important; } html.is-loading, body.loading { overflow: auto !important; }</style></noscript>
+</body>
+</html>
